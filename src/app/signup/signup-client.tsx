@@ -9,6 +9,7 @@ import {
   getArrayAppKey,
   getArrayAuthenticationKbaScriptUrl,
   getArrayEnrollApiUrl,
+  getArrayEnrollShowEmailPasswordFields,
 } from "@/lib/array/config";
 import { installArrayAuthNetworkInterceptor } from "@/lib/array/auth-network-interceptor";
 import { attachArrayEventListeners } from "@/lib/array/events";
@@ -114,7 +115,12 @@ export function SignupClient({ enrollScriptUrl }: Props) {
 
   return (
     <div className="mx-auto w-full max-w-lg space-y-4">
-      <ArrayAccountEnrollHost appKey={appKey} apiUrl={apiUrl} loginHref="/login" />
+      <ArrayAccountEnrollHost
+        appKey={appKey}
+        apiUrl={apiUrl}
+        loginHref="/login"
+        showEmailPasswordFields={getArrayEnrollShowEmailPasswordFields()}
+      />
       <p className="text-center text-sm text-zinc-500">
         After enrollment completes, use{" "}
         <Link className="font-medium text-zinc-800 underline" href="/login">

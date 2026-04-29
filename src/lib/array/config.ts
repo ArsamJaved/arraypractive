@@ -9,6 +9,17 @@ export function getArrayEnrollApiUrl(): string {
   return process.env.NEXT_PUBLIC_ARRAY_ENROLL_API_URL?.trim() ?? DEFAULT_MOCK_API;
 }
 
+/**
+ * When true, enroll shows email/password and POST /user/v2 includes `password`.
+ * Array's component navigator demo uses false for sandbox identities; that path
+ * often works when the password path returns 500 for the same appKey.
+ */
+export function getArrayEnrollShowEmailPasswordFields(): boolean {
+  const v =
+    process.env.NEXT_PUBLIC_ARRAY_ENROLL_SHOW_EMAIL_PASSWORD_FIELDS?.trim().toLowerCase();
+  return v === "true" || v === "1" || v === "yes";
+}
+
 export function getArrayLoginApiUrl(): string {
   return process.env.NEXT_PUBLIC_ARRAY_LOGIN_API_URL?.trim() ?? DEFAULT_MOCK_API;
 }

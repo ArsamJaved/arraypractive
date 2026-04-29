@@ -21,7 +21,9 @@ export function MissingArrayScriptHelp() {
       <p className="mt-3 text-xs text-amber-900/80">
         Optional overrides: <code className="rounded bg-amber-100 px-1">NEXT_PUBLIC_ARRAY_EMBED_CMS_BASE</code>,{" "}
         <code className="rounded bg-amber-100 px-1">NEXT_PUBLIC_ARRAY_ENROLL_SCRIPT_URL</code>,{" "}
-        <code className="rounded bg-amber-100 px-1">NEXT_PUBLIC_ARRAY_LOGIN_SCRIPT_URL</code>.
+        <code className="rounded bg-amber-100 px-1">NEXT_PUBLIC_ARRAY_LOGIN_SCRIPT_URL</code>,{" "}
+        <code className="rounded bg-amber-100 px-1">NEXT_PUBLIC_ARRAY_ENROLL_SHOW_EMAIL_PASSWORD_FIELDS</code>{" "}
+        (<code className="rounded bg-amber-100 px-1">true</code> only if you need the email/password step).
       </p>
     </div>
   );
